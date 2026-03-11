@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My First Webpage</title>
+
+        <meta charset="UTF -8">
+        <meta name="author" content="Ashley">
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    <body>
+
+        <form name="checkout-form" action="checkout.html" onsubmit="return validateForm()">
+
+            <label for="customer">Customer name:</label>
+            <input type="text" name="customer" id="customer" required>
+
+            <br><br>
+
+            <label for="dutchmillQuantity">Dutchmill (₱25 each):</label>
+            <input type="number" name="dutchmillQuantity" id="dutchmillQuantity" required min="0">
+
+            <br><br>
+
+            <label for="yakultQuantity">Yakult (₱15 each):</label>
+            <input type="number" name="yakultQuantity" id="yakultQuantity" required min="0">
+
+            <br><br>
+
+            <label for="money">Money for payment:</label>
+            <input type="number" name="money" id="money" required min="0">
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </form>
+
+        <script src="index.js"></script>
+
+    </body>
+</html>
